@@ -13,9 +13,13 @@ Organization名: amsy810org
 
 ### Organizationの作成とFork
 
+https://github.com/settings/tokens
+
 ```
 ORGANIZATION=amsy810org
-curl -XPOST https://api.github.com/repos/containerdaysjp/showks-canvas/forks -d "{'organization': '$ORGANIZATION'}"
+OAUTH_TOKEN=XXXXXXXXXXXXX
+
+curl -H "Authorization: token OAUTH_TOKEN" -X POST https://api.github.com/repos/containerdaysjp/showks-canvas/forks -d "{'organization': '$ORGANIZATION'}"
 ```
 
 ## DockerHub
