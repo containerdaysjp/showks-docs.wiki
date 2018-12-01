@@ -17,10 +17,7 @@ Organization名: amsy810org
   * repoに対しての権限を付与
 
 ```
-ORGANIZATION=amsy810org
-OAUTH_TOKEN=XXXXXXXXXXXXX
-
-curl -H "Authorization: token OAUTH_TOKEN" -X POST https://api.github.com/repos/containerdaysjp/showks-canvas/forks -d "{'organization': '$ORGANIZATION'}"
+curl -H "Authorization: token $GITHUB_TOKEN" -X POST https://api.github.com/repos/containerdaysjp/showks-canvas/forks -d "{\"organization\": \"$ORGANIZATION\"}"
 ```
 
 ## DockerHub
