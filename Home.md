@@ -13,7 +13,8 @@ Organization名: amsy810org
 
 ### Organizationの作成とFork
 
-https://github.com/settings/tokens
+* https://github.com/settings/tokens
+  * repoに対しての権限を付与
 
 ```
 ORGANIZATION=amsy810org
