@@ -13,6 +13,11 @@ Organization名: amsy810org
 
 ### Organizationの作成とFork
 
+```
+ORGANIZATION=amsy810org
+curl -XPOST https://api.github.com/repos/containerdaysjp/showks-canvas/forks -d "{'organization': '$ORGANIZATION'}"
+```
+
 ## DockerHub
 
 # Terraform
