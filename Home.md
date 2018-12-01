@@ -18,6 +18,14 @@ Organization名: amsy810org
 
 ```
 curl -H "Authorization: token $GITHUB_TOKEN" -X POST https://api.github.com/repos/containerdaysjp/showks-canvas/forks -d "{\"organization\": \"$ORGANIZATION\"}"
+curl -H "Authorization: token $GITHUB_TOKEN" -X POST https://api.github.com/repos/containerdaysjp/showks-aggregator/forks -d "{\"organization\": \"$ORGANIZATION\"}"
+curl -H "Authorization: token $GITHUB_TOKEN" -X POST https://api.github.com/repos/containerdaysjp/showks-portal-frontend/forks -d "{\"organization\": \"$ORGANIZATION\"}"
+curl -H "Authorization: token $GITHUB_TOKEN" -X POST https://api.github.com/repos/containerdaysjp/showks-concourse-pipelines/forks -d "{\"organization\": \"$ORGANIZATION\"}"
+curl -H "Authorization: token $GITHUB_TOKEN" -X POST https://api.github.com/repos/containerdaysjp/showks-spinnaker-pipelines/forks -d "{\"organization\": \"$ORGANIZATION\"}"
+curl -H "Authorization: token $GITHUB_TOKEN" -X POST https://api.github.com/repos/containerdaysjp/showks-form/forks -d "{\"organization\": \"$ORGANIZATION\"}"
+curl -H "Authorization: token $GITHUB_TOKEN" -X POST https://api.github.com/repos/containerdaysjp/showks-terraform/forks -d "{\"organization\": \"$ORGANIZATION\"}"
+curl -H "Authorization: token $GITHUB_TOKEN" -X POST https://api.github.com/repos/containerdaysjp/showks-manifests-stg/forks -d "{\"organization\": \"$ORGANIZATION\"}"
+curl -H "Authorization: token $GITHUB_TOKEN" -X POST https://api.github.com/repos/containerdaysjp/showks-manifests-prod/forks -d "{\"organization\": \"$ORGANIZATION\"}"
 ```
 
 ## DockerHub
