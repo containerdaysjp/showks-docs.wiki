@@ -28,7 +28,17 @@ curl -H "Authorization: token $GITHUB_TOKEN" -X POST https://api.github.com/repo
 curl -H "Authorization: token $GITHUB_TOKEN" -X POST https://api.github.com/repos/containerdaysjp/showks-manifests-prod/forks -d "{\"organization\": \"$ORGANIZATION\"}"
 ```
 
-## DockerHub
+
+## Google Cloud Registry
+
+```
+gcloud create...
+showks-aggregator
+showks-portal-frontend
+showks-form
+
+```
+
 
 # Terraform
 
